@@ -1,0 +1,649 @@
+{
+ "when": "2026-12-01T21:00:51.441Z",
+ "load": [
+  3.0947265625,
+  5.435546875,
+  15.1103515625
+ ],
+ "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
+ "rows": [
+  [
+   {
+    "kind": "test",
+    "name": "Equinox sunrise, two roads",
+    "ok": true,
+    "value": "89.519° by formula, 89.519° by turning the sky",
+    "note": "First gleam: upper limb on a flat horizon, 34′ refraction, 2560 BC.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "The sunrise lies on the due-east axis within 1°",
+    "ok": true,
+    "value": "0.48° north of east",
+    "note": "The axis is taken as exactly 90°; no survey of the Sphinx’s own bearing was opened here.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The June solstice sunrise on the same axis",
+    "ok": false,
+    "value": "28.53° away",
+    "note": "A wrong season must miss.",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "How much this proves",
+    "ok": null,
+    "value": "At Stonehenge’s latitude the equinox sunrise is 1.04° from east",
+    "note": "The equinox sun rises near due east everywhere. Facing east is enough; the sunrise adds no second fact.",
+    "pass": null
+   },
+   {
+    "kind": "note",
+    "name": "Leo at the equinox dawn of 10,500 BC",
+    "ok": null,
+    "value": "Regulus at altitude 10.6°, azimuth 106.8°",
+    "note": "Computed from the star’s own motion and ERFA precession. Where Leo stood is sky arithmetic; it does not date the statue.",
+    "pass": null
+   }
+  ],
+  [
+   {
+    "kind": "test",
+    "name": "Petrie’s four sides close on themselves",
+    "ok": true,
+    "value": "1.0 mm in 921.4 m",
+    "note": "Four lengths and four bearings walked round. Petrie 1883, s.21.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The same walk with two digits swapped on one side",
+    "ok": false,
+    "value": "686.6 mm open",
+    "note": "9069.4 typed as 9096.4 inches.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "π from perimeter ÷ 2 heights, inside the survey error",
+    "ok": true,
+    "value": "3.140 ± 0.004",
+    "note": "Slope 51°52′ ± 2′ (Petrie’s mean).",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "The same slope read three ways",
+    "ok": null,
+    "value": "22/7: 3.140 ± 0.004 inside · φ: 1.619 ± 0.001 outside",
+    "note": "π and 22/7 (a seked of 5½ palms) need slopes 0.013° apart, far inside the ±0.033° error: one measurement, not two discoveries. φ needs a slope 0.04° lower, 1.2 errors away: not excluded.",
+    "pass": null
+   },
+   {
+    "kind": "control",
+    "name": "π from Khafre’s pyramid",
+    "ok": false,
+    "value": "2.996 ± 0.005",
+    "note": "The next pyramid is 4:3, and π is gone.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The first edition’s Khafre, graded Confirmed, against Petrie’s survey",
+    "ok": false,
+    "value": "159.7 m out of place",
+    "note": "It stood at (-206,259) m from Khufu; the survey gives (-334.4, 353.9).",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "The Orion’s Belt map",
+    "ok": null,
+    "value": "Pinned at both ends, Alnilam lands 26.7 m from Khafre; the map must also be turned 35.6°",
+    "note": "Scale, position and rotation are free, so one number is left to test. Khafre’s base is 215 m wide.",
+    "pass": null
+   }
+  ],
+  [
+   {
+    "kind": "note",
+    "name": "King’s south shaft, 45.00°, and Alnitak",
+    "ok": null,
+    "value": "meets it in 2,492 BC",
+    "note": "Upper culmination, ERFA precession plus the star’s own motion; no refraction.",
+    "pass": null
+   },
+   {
+    "kind": "note",
+    "name": "King’s north shaft, 32.47°, and Thuban",
+    "ok": null,
+    "value": "meets it in 3,237 BC and 2,357 BC",
+    "note": "Upper culmination, ERFA precession plus the star’s own motion; no refraction.",
+    "pass": null
+   },
+   {
+    "kind": "note",
+    "name": "Queen’s south shaft, 39.61°, and Sirius",
+    "ok": null,
+    "value": "meets it in 2,359 BC",
+    "note": "Upper culmination, ERFA precession plus the star’s own motion; no refraction.",
+    "pass": null
+   },
+   {
+    "kind": "note",
+    "name": "Queen’s north shaft, 39.12°, and Kochab",
+    "ok": null,
+    "value": "meets it in 2,382 BC",
+    "note": "Upper culmination, ERFA precession plus the star’s own motion; no refraction.",
+    "pass": null
+   },
+   {
+    "kind": "test",
+    "name": "One year for all four shafts",
+    "ok": true,
+    "value": "2,401 BC, missing by 0.26° rms; 0.74° in 2560 BC",
+    "note": "A joint fit is the honest size of the claim. Shaft angles are Gantenbrink’s as commonly cited, not re-read.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The same four stars given to the wrong shafts",
+    "ok": false,
+    "value": "best 5.71° rms, in 2,001 BC",
+    "note": "The swap must not fit.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Today’s star positions, precession switched off",
+    "ok": false,
+    "value": "13.8° rms",
+    "note": "Without precession the shafts must miss.",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "How easy a match is",
+    "ok": null,
+    "value": "57% of made-up shafts also point within 0.5° of a star brighter than 2.5",
+    "note": "Every angle from 20° to 70°, both sides, 2600 to 2400 BC, 94 stars.",
+    "pass": null
+   },
+   {
+    "kind": "test",
+    "name": "Osiris shaft: the three drops add to 30.37 m",
+    "ok": true,
+    "value": "9.62 + 13.25 + 7.5 = 30.37 m",
+    "note": "Hawass 2007, as read in the evidence atlas.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The first edition’s third level at 41.48 m",
+    "ok": false,
+    "value": "no drop, or sum of drops, gives it",
+    "note": "Loom GZ-2: the figure appears in no opened source.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Drawn slope of KS, read back from the X3D",
+    "ok": true,
+    "value": "45.00° drawn, 45.00° cited",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Drawn slope of KN, read back from the X3D",
+    "ok": true,
+    "value": "32.47° drawn, 32.47° cited",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Drawn slope of QS, read back from the X3D",
+    "ok": true,
+    "value": "39.61° drawn, 39.61° cited",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Drawn slope of QN, read back from the X3D",
+    "ok": true,
+    "value": "39.12° drawn, 39.12° cited",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The first edition’s King’s south shaft, graded Confirmed",
+    "ok": false,
+    "value": "34.9° drawn, 45.0° cited",
+    "note": "Its Grand Gallery also rises 33.5°, not 26.3°.",
+    "pass": true
+   }
+  ],
+  [
+   {
+    "kind": "test",
+    "name": "Precession, two independent models, AD 2026",
+    "ok": true,
+    "value": "0.1″ apart",
+    "note": "ERFA long-term table against the IAU 2006 polynomial. The table is interpolated linearly between 50-year steps.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "The same in 2560 BC",
+    "ok": true,
+    "value": "0.14′ apart",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The short-range polynomial at 13,000 BC, far outside its range",
+    "ok": false,
+    "value": "2.8° apart",
+    "note": "Outside its range the polynomial must leave the long-term model.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Where 300 stars stand, rotation against spherical trigonometry",
+    "ok": true,
+    "value": "worst 0.00″",
+    "note": "Random stars, years 10,500 BC to now, and hours.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The same check with the sky turning backwards",
+    "ok": false,
+    "value": "mean 68.2° off",
+    "note": "A sign error must show.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Polaris stands at the latitude of Giza today",
+    "ok": true,
+    "value": "30.61° against 29.98°",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Polaris in the first edition",
+    "ok": false,
+    "value": "12.6° up",
+    "note": "Its stars were placed by hand and turned as one rigid plate.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Thuban was the pole star of 2560 BC",
+    "ok": true,
+    "value": "1.34° from the pole",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Thuban in the first edition, 2560 BC",
+    "ok": false,
+    "value": "altitude -0.8°, under the horizon",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Thuban with precession switched off",
+    "ok": false,
+    "value": "25.6° from the pole",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "March equinox 2026, 14:46 UTC",
+    "ok": true,
+    "value": "solar longitude 0.006°",
+    "note": "Published time from memory of the almanac, not downloaded here.",
+    "pass": true
+   }
+  ],
+  [
+   {
+    "kind": "test",
+    "name": "Giza to Hawara, two roads",
+    "ok": true,
+    "value": "81.6 km on a sphere, 81.4 km on the WGS84 ellipsoid",
+    "note": "Published coordinates (Wikipedia), about 100 m good.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The first edition’s 40.27 km",
+    "ok": false,
+    "value": "41.4 km short",
+    "note": "It drew Hawara at half the distance and due south.",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "Where it lies",
+    "ok": null,
+    "value": "22.9 km west and 78.1 km south, bearing 196.3°; the curve of the Earth drops it 0.52 km",
+    "note": "Built at that true offset in the X3D.",
+    "pass": null
+   },
+   {
+    "kind": "test",
+    "name": "Summit to summit, Hawara is hidden by the Earth",
+    "ok": true,
+    "value": "horizons reach 70.4 km of 81.6 km",
+    "note": "Geometric, both bases at one level; refraction would add about 8%. Desert between is not modelled.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The same line of sight at the first edition’s distance",
+    "ok": false,
+    "value": "they would see each other",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "The Labyrinth’s footprint",
+    "ok": null,
+    "value": "Petrie’s bed of chips, about 1000 × 800 ft, is 7.4 ha; the first edition drew 2.3 ha (31%)",
+    "note": "Petrie 1889 as commonly cited, not re-read here. The plan of twelve courts is Herodotus’ sentence, drawn.",
+    "pass": null
+   }
+  ],
+  [
+   {
+    "kind": "note",
+    "name": "The belt is not a row in space",
+    "ok": null,
+    "value": "Alnitak 736, Alnilam 1977, Mintaka 692 light years",
+    "note": "HYG v4.1 distances; the two nearer ones are uncertain by about a tenth, Alnilam by more.",
+    "pass": null
+   },
+   {
+    "kind": "test",
+    "name": "Belt length from Earth",
+    "ok": true,
+    "value": "2.736° (atlas: 2.736° in AD 2000)",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The same figure seen from 394 light years away",
+    "ok": false,
+    "value": "4.33°",
+    "note": "The pattern exists only from here.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Gaia counts grow like a volume",
+    "ok": true,
+    "value": "40,146 within 50 pc, 300,227 within 100: power 2.90",
+    "note": "Three if every star were seen; the faintest red dwarfs are missed far out.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Two catalogues, one sky",
+    "ok": true,
+    "value": "134 of 300 bright HYG neighbours have a Gaia star within 0.35 pc",
+    "note": "Gaia saturates on many bright stars, so not all can match.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The same match with one axis mirrored",
+    "ok": false,
+    "value": "8 of 300",
+    "note": "",
+    "pass": true
+   }
+  ]
+ ],
+ "checks": [
+  [
+   "every witness test agrees",
+   true,
+   "21/21"
+  ],
+  [
+   "every control fails",
+   true,
+   "17/17"
+  ],
+  [
+   "witness 1 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "witness 2 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "witness 3 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "witness 4 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "witness 5 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "witness 6 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "no network request in the default page",
+   true,
+   []
+  ],
+  [
+   "all shots open with no console error",
+   true,
+   []
+  ],
+  [
+   "helio: sky is brightest toward the sun at 7.2 h",
+   true,
+   "brightest 90°, sun 96°"
+  ],
+  [
+   "helio: sky is brightest toward the sun at 10 h",
+   true,
+   "brightest 120°, sun 127°"
+  ],
+  [
+   "helio: sky is brightest toward the sun at 16.6 h",
+   true,
+   "brightest 270°, sun 263°"
+  ],
+  [
+   "pc: sky is brightest toward the sun at 7.2 h",
+   true,
+   "brightest 90°, sun 96°"
+  ],
+  [
+   "pc: sky is brightest toward the sun at 10 h",
+   true,
+   "brightest 120°, sun 127°"
+  ],
+  [
+   "pc: sky is brightest toward the sun at 16.6 h",
+   true,
+   "brightest 270°, sun 263°"
+  ],
+  [
+   "no console error with PlayCanvas running",
+   true,
+   []
+  ],
+  [
+   "drawn star directions match trigonometry",
+   true,
+   7.664937917751749e-13
+  ],
+  [
+   "control: mirrored east-west must not match",
+   true,
+   149.29278604984037
+  ],
+  [
+   "saved X3D has the set clock and stars on",
+   true,
+   null
+  ],
+  [
+   "phone: no sideways scroll",
+   true,
+   [
+    390,
+    390,
+    []
+   ]
+  ],
+  [
+   "phone: no console error",
+   true,
+   []
+  ],
+  [
+   "dropped giza-vi.x3d opens",
+   true,
+   {
+    "c": {
+     "L": 12,
+     "C": 14,
+     "A": 10,
+     "S": 4
+    },
+    "n": 40,
+    "sub": "Opened from your file. Grades are read from it; a shape without one is not given one."
+   }
+  ],
+  [
+   "its grades are read, not all Confirmed (first edition gave C to all 37)",
+   true,
+   {
+    "L": 12,
+    "C": 14,
+    "A": 10,
+    "S": 4
+   }
+  ],
+  [
+   "a broken file is refused with a reason",
+   true,
+   "That file could not be opened: X3D does not parse: This page contains the following errors:error on line 1 at column 13: Premature end of data in tag Scene line 1\nBelow is a rendering of the page up to the first"
+  ],
+  [
+   "no console error with a dropped file",
+   true,
+   []
+  ],
+  [
+   "X_ITE opens the saved document",
+   true,
+   {
+    "engine": "xite",
+    "root": 53,
+    "sky": "0.666578 0.645971 -0.372015 4.85231",
+    "v": "16.6.0"
+   }
+  ],
+  [
+   "X_ITE follows the clock",
+   true,
+   [
+    "0.252461572269639 0.798574174651336 -0.546390375196232 4.74015736158476",
+    true
+   ]
+  ],
+  [
+   "no console error with X_ITE (no CSP)",
+   true,
+   []
+  ]
+ ],
+ "fps": {
+  "load": [
+   2.40087890625,
+   4.82861328125,
+   14.2763671875
+  ],
+  "blank": {
+   "fps": 120.1,
+   "p95ms": 9.2
+  },
+  "helio sphinx, turning": {
+   "fps": 57.9,
+   "p95ms": 25
+  },
+  "helio sphinx, still, converging": {
+   "fps": 61.4,
+   "p95ms": 24.1
+  },
+  "helio pyramids, turning": {
+   "fps": 58.5,
+   "p95ms": 25.1
+  },
+  "helio night, turning": {
+   "fps": 76.5,
+   "p95ms": 17.5
+  },
+  "helio space, turning": {
+   "fps": 67.2,
+   "p95ms": 17.6
+  },
+  "pc sphinx, turning": {
+   "fps": 47,
+   "p95ms": 33.8
+  },
+  "pc pyramids, turning": {
+   "fps": 56.4,
+   "p95ms": 25.1
+  },
+  "pc night, turning": {
+   "fps": 72.6,
+   "p95ms": 17.6
+  },
+  "load2": [
+   3.1875,
+   4.70556640625,
+   13.69140625
+  ],
+  "phone390x844x2": {
+   "fps": 50.7,
+   "p95ms": 25.7
+  }
+ },
+ "bad": 0
+}

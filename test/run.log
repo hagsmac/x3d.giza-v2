@@ -1,0 +1,78 @@
+pass every witness test agrees "21/21"
+pass every control fails "17/17"
+pass witness 1 has a test and a control 
+pass witness 2 has a test and a control 
+pass witness 3 has a test and a control 
+pass witness 4 has a test and a control 
+pass witness 5 has a test and a control 
+pass witness 6 has a test and a control 
+pass no network request in the default page []
+pass all shots open with no console error []
+pass helio: sky is brightest toward the sun at 7.2 h "brightest 90°, sun 96°"
+pass helio: sky is brightest toward the sun at 10 h "brightest 120°, sun 127°"
+pass helio: sky is brightest toward the sun at 16.6 h "brightest 270°, sun 263°"
+pass pc: sky is brightest toward the sun at 7.2 h "brightest 90°, sun 96°"
+pass pc: sky is brightest toward the sun at 10 h "brightest 120°, sun 127°"
+pass pc: sky is brightest toward the sun at 16.6 h "brightest 270°, sun 263°"
+pass no console error with PlayCanvas running []
+pass drawn star directions match trigonometry 7.664937917751749e-13
+pass control: mirrored east-west must not match 149.29278604984037
+pass saved X3D has the set clock and stars on 
+{
+ "load": [
+  2.40087890625,
+  4.82861328125,
+  14.2763671875
+ ],
+ "blank": {
+  "fps": 120.1,
+  "p95ms": 9.2
+ },
+ "helio sphinx, turning": {
+  "fps": 57.9,
+  "p95ms": 25
+ },
+ "helio sphinx, still, converging": {
+  "fps": 61.4,
+  "p95ms": 24.1
+ },
+ "helio pyramids, turning": {
+  "fps": 58.5,
+  "p95ms": 25.1
+ },
+ "helio night, turning": {
+  "fps": 76.5,
+  "p95ms": 17.5
+ },
+ "helio space, turning": {
+  "fps": 67.2,
+  "p95ms": 17.6
+ },
+ "pc sphinx, turning": {
+  "fps": 47,
+  "p95ms": 33.8
+ },
+ "pc pyramids, turning": {
+  "fps": 56.4,
+  "p95ms": 25.1
+ },
+ "pc night, turning": {
+  "fps": 72.6,
+  "p95ms": 17.6
+ },
+ "load2": [
+  3.1875,
+  4.70556640625,
+  13.69140625
+ ]
+}
+pass phone: no sideways scroll [390,390,[]]
+pass phone: no console error []
+pass dropped giza-vi.x3d opens {"c":{"L":12,"C":14,"A":10,"S":4},"n":40,"sub":"Opened from your file. Grades are read from it; a shape without one is not given one."}
+pass its grades are read, not all Confirmed (first edition gave C to all 37) {"L":12,"C":14,"A":10,"S":4}
+pass a broken file is refused with a reason "That file could not be opened: X3D does not parse: This page contains the following errors:error on line 1 at column 13: Premature end of data in tag Scene line 1\nBelow is a rendering of the page up to the first"
+pass no console error with a dropped file []
+pass X_ITE opens the saved document {"engine":"xite","root":53,"sky":"0.666578 0.645971 -0.372015 4.85231","v":"16.6.0"}
+pass X_ITE follows the clock ["0.252461572269639 0.798574174651336 -0.546390375196232 4.74015736158476",true]
+pass no console error with X_ITE (no CSP) []
+ALL PASS
