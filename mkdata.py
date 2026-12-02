@@ -1,7 +1,9 @@
 """Rebuild src/data.js: bright stars (HYG v4.1 via demo 65 sky.x3d), precession and obliquity (ERFA via the same demo), Petrie survey, and Gaia GCNS (scivis cosmos-data.js).
 Run: python3 -I mkdata.py  (reads other folders, writes only src/data.js)"""
 import re, json, math, struct, zlib, base64, hashlib
-W='/Users/handshake/Projects/x3d/work/'; B=W+'demo-frontpage-95/docs/demos/blender-giza-numbers/'
+import os
+B=os.environ.get('GIZA_NUMBERS','../demo-frontpage-95/docs/demos/blender-giza-numbers').rstrip('/')+'/'  # x3d.demo docs/demos/blender-giza-numbers
+GCNS=os.environ.get('SCIVIS_COSMOS','../scivis/src/cosmos-data.js')
 x=open(B+'v4/assets/sky.x3d').read(); sky=json.load(open(B+'v4/assets/sky-data.json')); cel=json.load(open(B+'v6/assets/celestial-data.json')); sur=json.load(open(B+'v6/assets/survey.json'))
 i=x.index("DEF='StarsBright'"); g=lambda k: list(map(float,re.search(k+"='([^']*)'",x[i:]).group(1).split()))
 P,S,C=g('positions'),g('scales'),g('sphericalHarmonicsDegree0Coef0'); n=sky['bright']
@@ -18,7 +20,7 @@ D=dict(n=n,stars=base64.b64encode(zlib.compress(b,9)).decode(),mag=base64.b64enc
  bayer=[[l['i'],l['n']] for l in sky['labels'] if l['t']==2 and l['i']<n and l['m']<3.6],
  lines=[[a,c,nm] for a,c,nm in sky['lines'] if a<n and c<n], movers=[[k]+v for k,v in mv.items()],
  prec=sky['precession'], obl=cel['obliquity'], survey=sur['squares']['casing'], survey_core=sur['squares']['core'], src='HYG v4.1 (David Nash, CC BY-SA 4.0); ERFA 2.0.1.5 ltp/ltpecl (Vondrak 2011) sampled every 50 years; Petrie 1883 ss.20-21', sky_sha256=hashlib.sha256(x.encode()).hexdigest())
-c=open(W+'scivis/src/cosmos-data.js').read(); gi=c.index('{'); G=json.loads(c[gi:c.rindex('}')+1]); print({k:(len(v) if hasattr(v,'__len__') else v) for k,v in G.items()})
+c=open(GCNS).read(); gi=c.index('{'); G=json.loads(c[gi:c.rindex('}')+1]); print({k:(len(v) if hasattr(v,'__len__') else v) for k,v in G.items()})
 dec=lambda s:zlib.decompress(base64.b64decode(s)); xyz=struct.unpack('<%dh'%(3*G['n']),dec(G['xyz'])); mg=struct.unpack('<%dh'%G['n'],dec(G['mg'])); col=struct.unpack('<%dh'%G['n'],dec(G['col']))
 # which axes? match against HYG nearby stars turned to galactic
 R=[[-0.0548755604,-0.8734370902,-0.4838350155],[0.4941094279,-0.4448296300,0.7469822445],[-0.8676661490,-0.1980763734,0.4559837762]]
