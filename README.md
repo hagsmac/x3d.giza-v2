@@ -69,3 +69,7 @@ Controls: drag to turn, wheel to zoom, right-drag to move, W A S D Q E to walk, 
 - Survey: Petrie, *The Pyramids and Temples of Gizeh*, 1883. Shaft angles as commonly cited (Gantenbrink).
 - Earlier Giza work in x3d.demo and x3d.loom; renderer ideas from the scivis pages.
 - The relief, single blocks, the Sphinx's form, the temples and the Labyrinth are drawn by hand and graded so.
+
+## Licence
+
+Code: MIT (see `LICENSE`). Star data in `src/data.js` and in the built page: CC BY-SA 4.0 (HYG) and ESA/Gaia terms; see `NOTICE.md`.
