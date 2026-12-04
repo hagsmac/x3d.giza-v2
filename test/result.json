@@ -1,9 +1,9 @@
 {
- "when": "2026-12-04T05:39:54.650Z",
+ "when": "2026-12-04T19:06:06.340Z",
  "load": [
-  7.84619140625,
-  9.0556640625,
-  6.81591796875
+  3.6708984375,
+  5.5673828125,
+  4.70849609375
  ],
  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
  "rows": [
@@ -626,18 +626,224 @@
     "note": "Every surface in the hall is invented, as its captions say. The passages and chambers follow the survey.",
     "pass": true
    }
+  ],
+  [
+   {
+    "kind": "test",
+    "name": "The three Osiris shafts add up to 30.37 m",
+    "ok": true,
+    "value": "9.62 + 13.25 + 7.5 = 30.37 m",
+    "note": "Hawass 2007, as summarised in the x3d.demo Giza Atlas v3 (card three-levels-architecture); not re-read",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The shaft is 41.48 m deep",
+    "ok": false,
+    "value": "41.48 is 11.11 m more than the sum",
+    "note": "The figure appears in none of the sources opened for the Atlas; a section’s 35.45 m is a datum label.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The 35.45 m on the section is the sum of the shafts",
+    "ok": false,
+    "value": "5.08 m apart",
+    "note": "A datum is where the drawing measures from, not what the shafts add to.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "The Big Void is a tiny part of the pyramid",
+    "ok": true,
+    "value": "at least 400 m³ (30 m × 13.3 m²) of 2.60 million m³: 0.015%, about 333 blocks of 1.2 m³",
+    "note": "Petrie 1883: Grand Gallery 8.6 m high, 2.06 m wide at the floor, 1.04 m at the top, approximate; 1.2 m³ per block is an assumption. The void is large for a room and small for a pyramid.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The Big Void is more than 1% of the pyramid",
+    "ok": false,
+    "value": "0.015%",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "The north-face corridor",
+    "ok": true,
+    "value": "9 × 2 × 2 m = 36 m³, about 30 blocks",
+    "note": "Procureur et al., Nat. Commun. 14, 1144 (2023): about 9 m long, about 2 × 2 m, north end about 0.84 m behind the chevron (as summarised in Atlas v3, north-face-corridor)",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "Why muons see it",
+    "ok": true,
+    "value": "6,600 g/cm² of limestone missing along a 30 m crossing",
+    "note": "Density 2.2 g/cm³ assumed. Muons lose energy in proportion to the matter crossed, so a void shows as a surplus. The papers’ significance levels are cited, not recomputed here.",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "The Hall of Records and the one system",
+    "ok": true,
+    "value": "authored",
+    "note": "Seismic and radar looks (SRI 1977–78, Waseda 1987, Dobecki 1991, the 2018–19 radar beside the Sphinx Temple) are reported in the Atlas; none has produced a surveyed hall, and Lehner points to a natural fissure in the Sphinx’s body.",
+    "pass": true
+   }
+  ],
+  [
+   {
+    "kind": "test",
+    "name": "The three inverted pyramids never touch",
+    "ok": true,
+    "value": "closest pair 264 m apart at the surface, wider below",
+    "note": "Half-bases are Petrie’s; the pyramids shrink with depth.",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "The cost of the mirror",
+    "ok": true,
+    "value": "5.06 million m³ of rock, 1.95 × Khufu’s own volume",
+    "note": "Pure arithmetic on surveyed bases and heights. Nobody has proposed a way to lift that rock out of a pit narrowing to a point.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Khufu’s apex would lie below the water seen at the Osiris Shaft",
+    "ok": true,
+    "value": "146.7 m down against 30.37 m",
+    "note": "Level 3 of the Osiris Shaft is flooded (Hassan, Hawass). The water table elsewhere is not known to this page.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The Osiris Shaft shows the water is deeper than 146 m",
+    "ok": false,
+    "value": "30.37 m is the deepest anyone has stood",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "The pressure at the tip",
+    "ok": true,
+    "value": "about 1.1 MPa (11 bar) at the apex, with water at the Osiris Level 3 depth",
+    "note": "ρ g h with ρ = 1,000 kg/m³ and g = 9.81. Any dry mirror would need a seal that holds this, or pumps that never stop.",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "Everything under the ground here is drawn",
+    "ok": true,
+    "value": "4 grades: surveyed, likely, suspected, authored",
+    "note": "The legend layers are Authored. The 648 m cylinders are a press-conference claim. The Big Void and the north-face corridor are real measurements of missing density, with their shapes still open.",
+    "pass": true
+   }
+  ],
+  [
+   {
+    "kind": "test",
+    "name": "Free fall from the summit follows √(2gh)",
+    "ok": true,
+    "value": "52.0 m/s against 52.1 m/s over 138.5 m",
+    "note": "The face removed, no omens, fixed step 1/240 s, semi-implicit Euler.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Gravity scales do nothing to the speed",
+    "ok": false,
+    "value": "with the scales at ×0.35: 48.5 m/s against 52.1 m/s (while the scales last)",
+    "note": "Four seconds of the scales fall short of the full drop; the speed must differ.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "The same seed gives the same fall, bit for bit",
+    "ok": true,
+    "value": "20 hashes, final 4bfffa87",
+    "note": "FNV-1a over the state’s bits, once a simulated second.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "A different seed gives the same fall",
+    "ok": false,
+    "value": "seed 7: 4bfffa87; seed 8: ebdf77fd",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "A checkpoint restored and run on gives the same state",
+    "ok": true,
+    "value": "identical after 6 more seconds, from a checkpoint at 6 s",
+    "note": "The Ankh: a snapshot of the body, the omens and the random-number generator.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "A checkpoint restored without its random numbers still agrees",
+    "ok": false,
+    "value": "diverges at once",
+    "note": "Restoring half the state must be caught.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Without omens the body never gains energy",
+    "ok": true,
+    "value": "largest gain in a step: 5.8e-5 J/kg",
+    "note": "A point mass bouncing on stone loses energy at every contact.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Omens leave the energy alone",
+    "ok": false,
+    "value": "with the Ba and Set: gained up to 145.0 J/kg in a step",
+    "note": "They are forces the sim does not hide; the page says so.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "After an Ankh, the whole timeline replays from the seed and its log",
+    "ok": true,
+    "value": "8 events, same hash 5c01f419",
+    "note": "Rewound to 7 s, the fate reseeded, one omen sent by hand; the page’s Verify replay does the same.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "A log with one omen a step late replays the same",
+    "ok": false,
+    "value": "different hash 1fcb1219",
+    "note": "One step is 4 ms.",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "What is and is not simulated",
+    "ok": true,
+    "value": "a point mass on 146 steps",
+    "note": "Courses are drawn at 0.948 m where about 203 remain, so a real fall would meet more steps. One body, no spin, no ragdoll: that is the Summit Duel’s job. Omen strengths are game constants. Hits count impulses above 18 N·s for an 80 kg body, the Duel’s rule.",
+    "pass": true
+   }
   ]
  ],
  "checks": [
   [
    "every witness test agrees",
    true,
-   "32/32"
+   "41/41"
   ],
   [
    "every control fails",
    true,
-   "27/27"
+   "36/36"
   ],
   [
    "witness 1 has a test and a control",
@@ -683,6 +889,91 @@
    "witness 9 has a test and a control",
    true,
    null
+  ],
+  [
+   "witness 11 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "witness 12 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "witness 13 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_HOLLOW",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_OSIRIS",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_SPHINXV",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_HALL",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_ONESYS",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_DEEP",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_MIRROR",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_DATUM",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_WATER",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_FALLP",
+   true,
+   null
+  ],
+  [
+   "the X3D carries SW_GROUND",
+   true,
+   null
+  ],
+  [
+   "the X3D animates the seed-7 fall",
+   true,
+   null
+  ],
+  [
+   "the fall act builds its controls on top",
+   true,
+   null
+  ],
+  [
+   "the fall is the same bit for bit in the page and in Node",
+   true,
+   "4bfffa87"
   ],
   [
    "no network request in the default page",
@@ -846,71 +1137,71 @@
    "the descent fetches only jsDelivr and hagopjay.github.io",
    true,
    [
-    "http://127.0.0.1:51869",
+    "http://127.0.0.1:57825",
     "https://cdn.jsdelivr.net",
     "https://hagopjay.github.io",
-    "blob:http://127.0.0.1:51869"
+    "blob:http://127.0.0.1:57825"
    ]
   ]
  ],
  "fps": {
   "load": [
-   20.18310546875,
-   11.77587890625,
-   8.0576171875
+   2.99169921875,
+   4.96630859375,
+   4.54736328125
   ],
   "blank": {
-   "fps": 60.5,
-   "p95ms": 16.8
+   "fps": 60.2,
+   "p95ms": 16.7
   },
   "helio sphinx, turning": {
-   "fps": 17.7,
-   "p95ms": 66.8
+   "fps": 55.4,
+   "p95ms": 33.3
   },
   "helio sphinx, still, converging": {
-   "fps": 18.2,
-   "p95ms": 66.7
+   "fps": 60.2,
+   "p95ms": 16.8
   },
   "helio pyramids, turning": {
-   "fps": 19,
-   "p95ms": 83.4
+   "fps": 60.1,
+   "p95ms": 16.7
   },
   "helio night, turning": {
-   "fps": 23.1,
-   "p95ms": 66.7
+   "fps": 60.2,
+   "p95ms": 16.7
   },
   "helio space, turning": {
-   "fps": 23.6,
-   "p95ms": 66.7
+   "fps": 59.5,
+   "p95ms": 16.8
   },
   "pc sphinx, turning": {
-   "fps": 13.7,
-   "p95ms": 66.7
+   "fps": 56.9,
+   "p95ms": 33.3
   },
   "pc pyramids, turning": {
-   "fps": 16.8,
-   "p95ms": 116.6
+   "fps": 56.1,
+   "p95ms": 33.3
   },
   "pc night, turning": {
-   "fps": 24,
-   "p95ms": 66.7
+   "fps": 60.1,
+   "p95ms": 16.8
   },
   "helio coil, turning": {
-   "fps": 22.5,
-   "p95ms": 66.7
+   "fps": 60,
+   "p95ms": 16.8
   },
   "pc coil, turning": {
-   "fps": 24.8,
-   "p95ms": 66.7
+   "fps": 60.1,
+   "p95ms": 16.8
   },
   "load2": [
-   12.29443359375,
-   11.3251953125,
-   8.18994140625
+   5.84375,
+   5.73974609375,
+   4.88818359375
   ],
   "phone390x844x2": {
-   "fps": 21.4,
-   "p95ms": 66.7
+   "fps": 52.6,
+   "p95ms": 33.3
   }
  },
  "bad": 0

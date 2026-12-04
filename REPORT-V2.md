@@ -33,6 +33,22 @@ Instruments: the casing angles are Petrie's (51°52′ ± 2′, 53°10′ ± 4�
 - **PlayCanvas.** A pool of additive line meshes is refilled in place each frame, and only the segments in use are drawn. The coil uses the omni light.
 - **X_ITE.** It reads plain X3D: six still frames of arcs in a `Switch`, flipped by `TimeSensor` → `IntegerSequencer` → `whichChoice`, with `LineProperties` widths.
 
+## V2.1: the hollow, the mirror and the fall (acts XI to XIII)
+
+Added after the V2 commit (9411e48). Same files: `dist/giza-v2.html` and `dist/giza-v2.x3d` (125 shapes). The survey that fed it is in `SURVEY-GIZA.md`.
+
+| Act | What it shows | Kind |
+|---|---|---|
+| **XI The hollow** | The Big Void and the north-face corridor (muons); the Osiris Shaft, its three levels and island; the paw cavity (seismic, 1991); the Hall of Records and the "one system", drawn as the legend has them; two crawl viewpoints for the descent. Every layer is graded C, L, S or A. | Voids: measurements with open shapes. Shaft: excavated. Hall and tunnels: **authored** |
+| **XII The mirror** | Three inverted pyramids (apex 147, 144 and 65 m down), a water plane, a 648 m cylinder claim, a depth slider | Mirror: **authored**. 648 m: a **claim** |
+| **XIII The fall** | A point mass dropped from the summit: omen deck, seven time curves, rewind (Ankh), replay hash, bounce guess, a seed link | **Simulation**, game constants labelled |
+
+Witnesses XI to XIII keep the rule: depth sums (30.37 m against the 41.48 m and 35.45 m that are not sums); the Big Void as 0.015% of the pyramid (against ">1%"); the three mirrors never touch; Khufu's apex lies below the water seen at the Osiris Shaft (against "the water is deeper than 146 m"); free fall against √(2gh); the same seed gives the same bits (against another seed); a checkpoint restored with and without its random numbers; energy never rises without omens (against with); a replay after an Ankh (against one step late).
+
+V2.1 checks (`node test/run.mjs`, ALL PASS, 13 witnesses; 60 fps beside a quiet machine this run; `node test/fall.mjs`, 4 of 4: the body falls, the Ankh rewinds, it comes to rest, the replay matches). The X3D carries all eleven new switches and animates the seed-7 fall.
+
+Everything below the ground is drawn except the Osiris Shaft's depths. Positions of the Osiris Shaft, the paw cavity and the Hall are hand-placed; only the sizes the sources give are used. The Big Void's position in the pyramid is placed by eye from the published figure. Atlas numbers are the Atlas's, not re-read from the papers.
+
 ## Defects found and fixed while building
 
 1. Frames froze after the coil acts. The effects pass turned depth testing back on, and the full-screen passes then failed against the preserved canvas depth. Fix: restore the state the pass found.
