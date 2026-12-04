@@ -1,9 +1,9 @@
 {
- "when": "2026-12-02T00:49:15.905Z",
+ "when": "2026-12-04T05:39:54.650Z",
  "load": [
-  10.34912109375,
-  8.54248046875,
-  7.9560546875
+  7.84619140625,
+  9.0556640625,
+  6.81591796875
  ],
  "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M3, Unspecified Version)",
  "rows": [
@@ -418,18 +418,226 @@
     "note": "",
     "pass": true
    }
+  ],
+  [
+   {
+    "kind": "test",
+    "name": "Khufu: perimeter ÷ height = 2π",
+    "ok": true,
+    "value": "3.1401 ± 0.0037 against π 3.1416 (-0.4 errors)",
+    "note": "Instrument: Petrie’s casing angle 51°52′ ± 2′. The error is the angle’s, carried through.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Khafre: perimeter ÷ height = 2π",
+    "ok": false,
+    "value": "2.9960 ± 0.0054: 27 errors from π",
+    "note": "Same rule on the neighbour. If this passed, the π rule would say nothing about Khufu.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Khufu: face height ÷ half-base = φ",
+    "ok": true,
+    "value": "1.6195 ± 0.0012 against φ 1.6180",
+    "note": "Herodotus is often quoted for this; his text says something else about areas. Graded on the number only.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Menkaure: face height ÷ half-base = φ",
+    "ok": false,
+    "value": "1.5890 ± 0.0086",
+    "note": "Menkaure’s slope is the least certain of the three (± 0.25°) and still misses.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Khafre is a 3-4-5 triangle",
+    "ok": true,
+    "value": "53.167° ± 0.05° against 53.130°",
+    "note": "A rise of 4 for a run of 3: an easy rule to lay out with cords.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Khufu is a 3-4-5 triangle",
+    "ok": false,
+    "value": "51.867° against 53.130°: 38 errors",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "The survey cannot tell π, φ and the 5½-palm seked apart",
+    "ok": true,
+    "value": "π rule 51.854° (-0.4σ) · φ rule 51.827° (-1.2σ) · seked 5½ palms 51.843° (-0.7σ)",
+    "note": "4/π = 1.27324, √φ = 1.27202, 14/11 = 1.27273. They differ in the fourth digit; the casing angle is known to the third. The seked is the only one written in the builders’ own measure (Rhind papyrus, problems 56–60).",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "A 6-palm seked fits Khufu as well",
+    "ok": false,
+    "value": "49.399°: 75σ away",
+    "note": "Shows the test can fail: a neighbouring seked does not fit.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "A golden spiral runs through all three summits",
+    "ok": true,
+    "value": "worst miss 0.00 m",
+    "note": "Plan view, summit centres from Petrie. The spiral’s centre and size are fitted.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Only the golden ratio does it",
+    "ok": false,
+    "value": "1.2: 0.00 m · 1.4: 0.00 m · 2: 0.00 m · 3: 0.00 m",
+    "note": "Any three points lie on a log spiral of almost any growth rate, so the spiral is a drawing, not a finding.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Khufu’s latitude reads like the speed of light",
+    "ok": true,
+    "value": "29.979175° N against 29.9792458: 8 m apart, 5 digits shared",
+    "note": "The metre (1793) and the second (1967) are 4,300 years younger than the pyramid, so the match is in our units, not theirs.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The same match in gradians",
+    "ok": false,
+    "value": "33.3102 gon: 0 digits",
+    "note": "Change the angle unit and the coincidence goes.",
+    "pass": true
+   }
+  ],
+  [
+   {
+    "kind": "test",
+    "name": "Khufu, measured every way a chart does, hits some constants",
+    "ok": true,
+    "value": "5 hits at 3 digits from 2988 comparisons",
+    "note": "Ten units and their inverses, eleven measures, nineteen constants. Hits: height in inch inverse ≈ √3; perimeter in metre inverse ≈ 108; base ÷ height in pure ratio ≈ π/2; perimeter ÷ height in pure ratio ≈ 2π; face ÷ half-base in pure ratio ≈ φ",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Chance predicts about as many",
+    "ok": true,
+    "value": "chance expects 5.6; 1,000 random pyramids average 5.7",
+    "note": "Chance model: a log-uniform number shares its first d digits with t with probability log₁₀(1 + 1/prefix).",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "Khufu scores higher than 95% of random pyramids",
+    "ok": false,
+    "value": "Khufu beats 33% of them",
+    "note": "Random pyramids: base 50–300 m, slope 40–60°, seeded so the page always shows the same 1,000.",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "Literal digits",
+    "ok": true,
+    "value": "1,080 against 1,079.57: 2 literal digits, 4 after rounding",
+    "note": "Gold on the page marks only digits that match character for character.",
+    "pass": true
+   }
+  ],
+  [
+   {
+    "kind": "test",
+    "name": "The King’s Chamber’s lowest mode",
+    "ok": true,
+    "value": "16.38 Hz along its length, then 29.4, 32.7, 32.8 Hz",
+    "note": "Petrie 1883 §155: 412.40 × 206.29 in, height 230.09 in. Sound at 343.2 m/s (20 °C); a warmer room raises every mode by about 0.17% per degree.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "A room mode lies within 1% of 117 Hz",
+    "ok": true,
+    "value": "(0,0,4) at 117.45 Hz, 0.38% away",
+    "note": "The often-quoted “F♯” figure.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "117 Hz is special: closer to a mode than 90% of frequencies",
+    "ok": false,
+    "value": "76% of 100–140 Hz lie closer; 99% lie within 1%",
+    "note": "160 modes below 150 Hz: above about 60 Hz this room rings near every note.",
+    "pass": true
+   },
+   {
+    "kind": "test",
+    "name": "Fair-weather power into Khufu’s footprint is under 1 W",
+    "ok": true,
+    "value": "106 nA × 250 kV = 27 mW over 5.31 ha",
+    "note": "Global atmospheric circuit: about 250 kV and 2 pA/m² in fair weather (Rycroft et al. 2000).",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The air could pay for the coil’s 1 GW arcs",
+    "ok": false,
+    "value": "short by a factor of 23 billion",
+    "note": "The coil on this page is science fiction; its ledger shows what it would have to be fed.",
+    "pass": true
+   },
+   {
+    "kind": "control",
+    "name": "The whole planet’s circuit could pay for it",
+    "ok": false,
+    "value": "about 250 MW for the whole Earth (≈ 1 kA × 250 kV)",
+    "note": "",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "The pyramid and radio waves",
+    "ok": true,
+    "value": "Balezin et al. 2018, J. Appl. Phys. 124, 034903",
+    "note": "A simulation found the pyramid can gather radio waves of 200–600 m wavelength into its chambers. The shells drawn in the coil act illustrate that paper; they are not recomputed here, and it says nothing about ancient use.",
+    "pass": true
+   }
+  ],
+  [
+   {
+    "kind": "note",
+    "name": "The crawl is a separate X3D document",
+    "ok": true,
+    "value": "hagopjay.github.io/x3d.demo · blender-giza-crawl v3",
+    "note": "Baked in Blender (Cycles, OptiX on an NVIDIA L4) and loaded on demand into X_ITE. It is not recomputed here; its own README carries its grades.",
+    "pass": true
+   },
+   {
+    "kind": "note",
+    "name": "The Hall of Records is authored",
+    "ok": true,
+    "value": "Grade A in that document",
+    "note": "Every surface in the hall is invented, as its captions say. The passages and chambers follow the survey.",
+    "pass": true
+   }
   ]
  ],
  "checks": [
   [
    "every witness test agrees",
    true,
-   "21/21"
+   "32/32"
   ],
   [
    "every control fails",
    true,
-   "17/17"
+   "27/27"
   ],
   [
    "witness 1 has a test and a control",
@@ -462,6 +670,21 @@
    null
   ],
   [
+   "witness 7 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "witness 8 has a test and a control",
+   true,
+   null
+  ],
+  [
+   "witness 9 has a test and a control",
+   true,
+   null
+  ],
+  [
    "no network request in the default page",
    true,
    []
@@ -484,7 +707,7 @@
   [
    "helio: sky is brightest toward the sun at 16.6 h",
    true,
-   "brightest 255°, sun 263°"
+   "brightest 270°, sun 263°"
   ],
   [
    "pc: sky is brightest toward the sun at 7.2 h",
@@ -517,6 +740,67 @@
    149.29278604984037
   ],
   [
+   "fiction feeds the coil and physics starves it",
+   true,
+   {
+    "myth": 1,
+    "real": 0,
+    "fx": 0,
+    "books": true,
+    "au": 0,
+    "pi": "628628",
+    "gone": true,
+    "fx0": 0
+   }
+  ],
+  [
+   "the coil ledger balances",
+   true,
+   {
+    "myth": 1,
+    "real": 0,
+    "fx": 0,
+    "books": true,
+    "au": 0,
+    "pi": "628628",
+    "gone": true,
+    "fx0": 0
+   }
+  ],
+  [
+   "gold marks only literal digits",
+   true,
+   {
+    "myth": 1,
+    "real": 0,
+    "fx": 0,
+    "books": true,
+    "au": 0,
+    "pi": "628628",
+    "gone": true,
+    "fx0": 0
+   }
+  ],
+  [
+   "V2 overlays leave with their act",
+   true,
+   {
+    "myth": 1,
+    "real": 0,
+    "fx": 0,
+    "books": true,
+    "au": 0,
+    "pi": "628628",
+    "gone": true,
+    "fx0": 0
+   }
+  ],
+  [
+   "the X3D carries the geometry and the coil, animated by its own clock",
+   true,
+   null
+  ],
+  [
    "saved X3D has the set clock and stars on",
    true,
    null
@@ -536,113 +820,97 @@
    []
   ],
   [
-   "dropped giza-vi.x3d opens",
+   "the descent loads the crawl into X_ITE from its own site",
    true,
    {
-    "c": {
-     "L": 12,
-     "C": 14,
-     "A": 10,
-     "S": 4
-    },
-    "n": 40,
-    "sub": "Opened from your file. Grades are read from it; a shape without one is not given one."
+    "engine": "crawl",
+    "roots": 90,
+    "vp": true
    }
   ],
   [
-   "its grades are read, not all Confirmed (first edition gave C to all 37)",
-   true,
-   {
-    "L": 12,
-    "C": 14,
-    "A": 10,
-    "S": 4
-   }
-  ],
-  [
-   "a broken file is refused with a reason",
-   true,
-   "That file could not be opened: X3D does not parse: This page contains the following errors:error on line 1 at column 13: Premature end of data in tag Scene line 1\nBelow is a rendering of the page up to the first"
-  ],
-  [
-   "no console error with a dropped file",
-   true,
-   []
-  ],
-  [
-   "X_ITE opens the saved document",
-   true,
-   {
-    "engine": "xite",
-    "root": 53,
-    "sky": "0.666578 0.645971 -0.372015 4.85231",
-    "v": "16.6.0"
-   }
-  ],
-  [
-   "X_ITE follows the clock",
+   "leaving the descent returns to the progressive view",
    true,
    [
-    "0.252461572269639 0.798574174651336 -0.546390375196232 4.74015736158476",
-    true
+    "helio",
+    null,
+    "none"
    ]
   ],
   [
-   "no console error with X_ITE (no CSP)",
+   "no console error in the descent",
    true,
    []
+  ],
+  [
+   "the descent fetches only jsDelivr and hagopjay.github.io",
+   true,
+   [
+    "http://127.0.0.1:51869",
+    "https://cdn.jsdelivr.net",
+    "https://hagopjay.github.io",
+    "blob:http://127.0.0.1:51869"
+   ]
   ]
  ],
  "fps": {
   "load": [
-   7.1923828125,
-   7.84716796875,
-   7.7275390625
+   20.18310546875,
+   11.77587890625,
+   8.0576171875
   ],
   "blank": {
-   "fps": 120.3,
-   "p95ms": 9.2
+   "fps": 60.5,
+   "p95ms": 16.8
   },
   "helio sphinx, turning": {
-   "fps": 49.2,
-   "p95ms": 33.4
+   "fps": 17.7,
+   "p95ms": 66.8
   },
   "helio sphinx, still, converging": {
-   "fps": 39,
-   "p95ms": 41.8
+   "fps": 18.2,
+   "p95ms": 66.7
   },
   "helio pyramids, turning": {
-   "fps": 56.3,
-   "p95ms": 25
+   "fps": 19,
+   "p95ms": 83.4
   },
   "helio night, turning": {
-   "fps": 70.6,
-   "p95ms": 17.6
+   "fps": 23.1,
+   "p95ms": 66.7
   },
   "helio space, turning": {
-   "fps": 62,
-   "p95ms": 25.9
+   "fps": 23.6,
+   "p95ms": 66.7
   },
   "pc sphinx, turning": {
-   "fps": 53.7,
-   "p95ms": 25.1
+   "fps": 13.7,
+   "p95ms": 66.7
   },
   "pc pyramids, turning": {
-   "fps": 34.6,
-   "p95ms": 49.6
+   "fps": 16.8,
+   "p95ms": 116.6
   },
   "pc night, turning": {
-   "fps": 37.3,
-   "p95ms": 42.6
+   "fps": 24,
+   "p95ms": 66.7
+  },
+  "helio coil, turning": {
+   "fps": 22.5,
+   "p95ms": 66.7
+  },
+  "pc coil, turning": {
+   "fps": 24.8,
+   "p95ms": 66.7
   },
   "load2": [
-   5.90673828125,
-   7.45263671875,
-   7.5908203125
+   12.29443359375,
+   11.3251953125,
+   8.18994140625
   ],
   "phone390x844x2": {
-   "fps": 25.1,
-   "p95ms": 58.3
+   "fps": 21.4,
+   "p95ms": 66.7
   }
  },
  "bad": 0
