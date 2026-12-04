@@ -1,6 +1,6 @@
 # x3d.giza: Giza, the witnesses
 
-**Open [`dist/giza-witnesses.html`](dist/giza-witnesses.html) in a browser** (one file, 7.3 MiB, no server needed). The source document is [`dist/giza-witnesses.x3d`](dist/giza-witnesses.x3d): X3D 4.0, 58 shapes, about 611,000 triangles, every shape graded **C** confirmed, **L** likely, **S** suspected or **A** authored.
+**Live: https://hagsmac.github.io/x3d.giza/** · or open [`dist/giza-witnesses.html`](dist/giza-witnesses.html) in a browser (one file, 7.3 MiB, no server needed). The source document is [`dist/giza-witnesses.x3d`](dist/giza-witnesses.x3d): X3D 4.0, 58 shapes, about 611,000 triangles, every shape graded **C** confirmed, **L** likely, **S** suspected or **A** authored.
 
 ![The Sphinx in the morning](docs/shots/a-0-0.jpg)
 
